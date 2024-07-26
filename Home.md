@@ -1,1 +1,1 @@
-Welcome to the RockPaperScissors_CNN wiki!
+Wiki for Rock Paper Scissors Convolutional Neural Network! 
